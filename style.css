@@ -144,9 +144,9 @@
         font-size: 1rem;
     }  
     .btn-two{
-       margin-left: .5rem;
+       margin-left: 0rem;
     }
-    .navlist ul li a{
+    .navlist li a{
         font-size=1rem
         
 }
