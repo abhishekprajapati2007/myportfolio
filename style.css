@@ -146,7 +146,7 @@
     .btn-two{
        margin-left: 0rem;
     }
-    .navlist li a{
-        font-size=1rem
+    .navlist{
+        gap=1.5rem
         
 }
